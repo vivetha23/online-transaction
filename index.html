@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Banking Interface</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="banking-app">
+        <h1>My Online Bank</h1>
+
+        <div class="account-summary">
+            <h2>Account Summary</h2>
+            <p><strong>Account Holder:</strong> John Doe</p>
+            <p><strong>Account Number:</strong> 1234 5678 9012</p>
+            <p><strong>Balance:</strong> ₹<span id="balance">50000</span></p>
+        </div>
+
+        <div class="transfer-section">
+            <h2>Transfer Money</h2>
+            <input type="text" id="recipient" placeholder="Recipient Name">
+            <input type="number" id="amount" placeholder="Amount ₹">
+            <button id="transferBtn">Transfer</button>
+            <p class="message" id="message"></p>
+        </div>
+
+        <div class="transactions">
+            <h2>Recent Transactions</h2>
+            <ul id="transactionList">
+                <li>+ ₹5000 (Salary)</li>
+                <li>- ₹2000 (Groceries)</li>
+                <li>- ₹1000 (Electricity Bill)</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
